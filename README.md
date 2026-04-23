@@ -1,6 +1,6 @@
 # # Movie Review API
 
-Hi! This is my assignment for Web II course.
+## This is my assignment for Web II Assignment 1
 
 ---
 
@@ -8,7 +8,7 @@ Hi! This is my assignment for Web II course.
 
 - **Name:** YIHUNE YESHANEW
 - **ID:** 099  
-- **Instructor:** Mrs. Mikyas
+- **Instructor:** Mrs. MIKIYAS
 - **Date:** April 23, 2026
 
 ---
@@ -54,8 +54,8 @@ All data is saved in a simple JSON file.
 
 ## Files
 
-- `server.js` - The main API server
-- `data.json` - Where movies are stored
+=>`server.js` - The main API server
+=> `data.json` - Where movies are stored
 
 ---
 
