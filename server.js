@@ -134,3 +134,4 @@ server.listen(PORT, () => {
 });
 // POST and PUT operations added for creating and updating movies
 // DELETE operation added - CRUD functionality complete
+// DELETE operation added - CRUD now complete
