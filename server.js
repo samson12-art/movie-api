@@ -138,3 +138,4 @@ server.listen(PORT, () => {
 // Added input validation for better error handling
 // Added data validation for year and rating fields
 // API now fully documented with comments
+// Code cleaned and formatted for readability
