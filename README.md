@@ -74,6 +74,6 @@ I made 8 commits showing my progress:
 
 ---
 
-**Submitted to Mrs. Mikyas** 
+**Submitted to Mrs. MIKIYAS** 
 
 *Thanks for checking my assignment!*
