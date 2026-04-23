@@ -136,3 +136,4 @@ server.listen(PORT, () => {
 // DELETE operation added - CRUD functionality complete
 // DELETE operation added - CRUD now complete
 // Added input validation for better error handling
+// Added data validation for year and rating fields
