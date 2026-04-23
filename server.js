@@ -132,3 +132,4 @@ server.listen(PORT, () => {
     console.log(`  PUT    /movies/:id`);
     console.log(`  DELETE /movies/:id`);
 });
+// POST and PUT operations added for creating and updating movies
