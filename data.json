@@ -1,0 +1,47 @@
+[
+  {
+    "title": "ሰማያዊ ፈረስ",
+    "director": "Mekdes Tsegaye",
+    "year": 2018,
+    "rating": 8,
+    "review": "አስደናቂ ፊልም ነው!",
+    "id": 2,
+    "createdAt": "2026-04-23T06:25:26.123Z"
+  },
+  {
+    "title": "ቁርግናዬ",
+    "director": "Yemane Demissie",
+    "year": 2020,
+    "rating": 9,
+    "review": "ታሪካዊ ፊልም ነው",
+    "id": 3,
+    "createdAt": "2026-04-23T06:25:26.348Z"
+  },
+  {
+    "title": "ሰማያዊ ፈረስ",
+    "director": "Mekdes Tsegaye",
+    "year": 2018,
+    "rating": 8,
+    "review": "አስደናቂ ፊልም ነው!",
+    "id": 4,
+    "createdAt": "2026-04-23T06:28:51.760Z"
+  },
+  {
+    "title": "ቁርግናዬ",
+    "director": "Yemane Demissie",
+    "year": 2020,
+    "rating": 9,
+    "review": "ታሪካዊ ፊልም ነው",
+    "id": 5,
+    "createdAt": "2026-04-23T06:29:05.335Z"
+  },
+  {
+    "title": "እንኳን ደስ ያለሽ",
+    "director": "Henok Ayele",
+    "year": 2022,
+    "rating": 7,
+    "review": "አስቂኝ ፊልም",
+    "id": 6,
+    "createdAt": "2026-04-23T06:29:19.857Z"
+  }
+]
