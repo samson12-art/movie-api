@@ -133,3 +133,4 @@ server.listen(PORT, () => {
     console.log(`  DELETE /movies/:id`);
 });
 // POST and PUT operations added for creating and updating movies
+// DELETE operation added - CRUD functionality complete
